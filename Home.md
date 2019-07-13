@@ -1,3 +1,6 @@
+## Project outline
+![](https://drive.google.com/uc?export=download&id=13SvzJcgM2OMSBsa2-R0kxblqc1C5cM1u)
+
 ## Detailed Project Plan
 
 ### Phase 1:
