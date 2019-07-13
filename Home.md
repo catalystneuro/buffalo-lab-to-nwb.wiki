@@ -35,6 +35,9 @@
   - [ ] What do GR001.ncs to GR004.ncs represent? Ground recordings? That would make sense given the 124 data channels and the likeliness that they have a 128 channel system. 
   - [ ] How do the SE*.nse (single electrode spike record) and SEGR*.nse files relate to the other files?
 - [ ] How to handle VR data?
+- [ ] Make presentation on phase 1
+  - [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
+
 
 ### Phase 2:
 - [ ] Copy over relevant metadata and data parsing from Phase 1
@@ -45,6 +48,8 @@
 - [ ] Make spike-thresholded data in NWB work with Plexon Offline Sorter
   - [ ] Write converter for NWB to binary or .mat for input into Plexon Offline Sorter OR 
   - [ ] Write ephys-only C++ API for reading and writing NWB files and ask Plexon to use it to implement an NWB importer/exporter
+- [ ] Make presentation on phase 2
+  - [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
 
 ### Extra:
 - [ ] Modify script to align timestamps across NWB files based on first eyeblinks
@@ -53,7 +58,6 @@
   - [ ] Create `ElectricalSeries` types and add to `NWBFile`
   - [ ] Verify that downsampled raw data matches given processed LFP and filtered and thresholded raw data matches processed given spike-thresholded data
 - [ ] Modify/write script to perform downsampling and spike thresholding on raw data in NWB file
-- [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
 
 ### Generalize:
 - [ ] Acquire Neuralynx data from other labs
