@@ -17,7 +17,7 @@
   - [ ] Create and add `ElectricalSeries` and `LFP` data types and add to `NWBFile`
 - [ ] Process Neuralynx events
   - [ ] Parse Events.nev data file
-  - [ ] Encode events in `NWBFile`
+  - [ ] ~~Encode events in NWBFile~~ Confirm that events match events from other data sources
 - [ ] Process behavioral and eye data
   - [ ] Parse Eye*.ncs data files
   - [ ] Parse .mat data file
