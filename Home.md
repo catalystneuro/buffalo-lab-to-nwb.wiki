@@ -41,6 +41,7 @@
 
 ### Phase 2:
 - [ ] Push new data through conversion pipeline
+- [ ] Add spike thresholding
 - [ ] Create NLX RecordingExtractor in [SpikeInterface/spikeextractors](https://github.com/SpikeInterface/spikeextractors)
 - [ ] Copy over relevant metadata and data parsing from Phase 1
 - [ ] Process spike-thresholded data
