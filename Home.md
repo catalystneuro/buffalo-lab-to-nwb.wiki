@@ -4,44 +4,51 @@
 ## Detailed Project Plan
 
 ### Phase 1:
-- [ ] Create `NWBFile`
-  - [ ] Get metadata from Yoni and set in `NWBFile`
-    - [ ] Need experiment description, session description, session ID, identifier, session start time, what to use as timestamps reference time, protocol, keywords, notes, stimulus notes
-  - [ ] Create electrodes and electrode groups and add to `NWBFile`
-    - [ ] Which electrodes belong in which electrode group?
+- [x] Create `NWBFile`
+  - [x] Get metadata from Yoni and set in `NWBFile`
+    - [x] Need experiment description, session description, session ID, identifier, session start time, what to use as timestamps reference time, protocol, keywords, notes, stimulus notes
+  - [x] Create electrodes and electrode groups and add to `NWBFile`
+    - [x] Which electrodes belong in which electrode group?
+  - Note: we have a file for Yoni to input
 - [x] Process sorted spikes
   - [x] Parse .nex5 data file
   - [x] Add to `Units` table with appropriate columns
-- [ ] Process LFP and spike-thresholded data
+- [x] Process LFP and spike-thresholded data
   - [x] Parse .mat data file
-  - [ ] Create and add `ElectricalSeries` and `LFP` data types and add to `NWBFile`
+  - [x] Create and add `ElectricalSeries` and `LFP` data types and add to `NWBFile`
 - [ ] Process Neuralynx events
-  - [ ] Parse Events.nev data file
-  - [ ] ~~Encode events in NWBFile~~ Confirm that events match events from other data sources
+  - [x] Parse Events.nev data file -- Yoni has already processed this
+  - [ ] ~~Encode events in NWBFile~~ **Confirm that events match events from other data sources**
 - [ ] Process behavioral and eye data
-  - [ ] Parse Eye*.ncs data files
-  - [ ] Parse .mat data file
-  - [ ] Parse SP_Ymaze_Log_*.txt files
-  - [ ] Parse SP_Ymaze_EyeLog_*.txt files
-  - [ ] Parse SP_Ymaze New_Log_*.txt files
-  - [ ] Parse SP_Ymaze New_EyeLog_*.txt files
-  - [ ] Parse SP_Calibration_Log_*.txt files
-  - [ ] Parse SP_Calibration_EyeLog_*.txt files
-  - [ ] Parse SP_Calibration_CalibrationLog_*.txt files
-  - [ ] Why do some files have a "replay" suffix?
-  - [ ] Create `TimeSeries` and other data types and add to `NWBFile`
-- [ ] Address remaining files:
-  - [ ] What does DataProcessingErrors.nde contain?
-  - [ ] What do GR001.ncs to GR004.ncs represent? Ground recordings? That would make sense given the 124 data channels and the likeliness that they have a 128 channel system. 
-  - [ ] How do the SE*.nse (single electrode spike record) and SEGR*.nse files relate to the other files?
-- [ ] How to handle VR data?
-- [ ] Make presentation on phase 1
-  - [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
+  - Yoni wrote scripts to process behavioral and eye data
+  - [x] Parse Eye*.ncs data files
+  - [x] Parse .mat data file
+  - [x] Parse SP_Ymaze_Log_*.txt files
+  - [x] Parse SP_Ymaze_EyeLog_*.txt files
+  - [x] Parse SP_Ymaze New_Log_*.txt files
+  - [x] Parse SP_Ymaze New_EyeLog_*.txt files
+  - [x] Parse SP_Calibration_Log_*.txt files
+  - [x] Parse SP_Calibration_EyeLog_*.txt files
+  - [x] Parse SP_Calibration_CalibrationLog_*.txt files
+  - [ ] Why do some files have a "replay" suffix? **Emailed Yoni 2019-08-27 about**
+  - [x] Create `TimeSeries` and other data types and add to `NWBFile`
+- [x] Address remaining files:
+  - [x] What does DataProcessingErrors.nde contain?
+    - Ignore because it should be empty (16 kb header only)
+  - [] What do GR001.ncs to GR004.ncs represent? Ground recordings? That would make sense given the 124 data channels and the likeliness that they have a 128 channel system. 
+    - These are ground recordings and the four should be the same. We should store one just in case.
+    - [ ] Store a ground recording. Verify that the four are the same. 
+  - [x] How do the SE*.nse (single electrode spike record) and SEGR*.nse files relate to the other files?
+- [x] How to handle VR data?
+  - We discussed this with Yoni
+- [x] Make presentation on phase 1
+  - [x] Demonstrate usage of NWB community analysis and visualization tools on this data
 
 
 ### Phase 2:
 - [ ] Push new data through conversion pipeline
-- [ ] Add spike thresholding
+  - Waiting on Yoni to send processed behavior
+- [ ] Integrate Yoni's filtering, downsampling, and spike thresholding python script
 - [ ] Follow up with Jon about electrode position
 - [ ] Create NLX RecordingExtractor in [SpikeInterface/spikeextractors](https://github.com/SpikeInterface/spikeextractors)
 - [ ] Copy over relevant metadata and data parsing from Phase 1
@@ -56,12 +63,12 @@
   - [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
 
 ### Extra:
-- [ ] Modify script to align timestamps across NWB files based on first eyeblinks
-- [ ] Process raw data
+- [ ] Integrate script to align timestamps across NWB files based on first eyeblinks
+- [x] Process raw data
   - [x] Parse CSC*.ncs data file
-  - [ ] Create `ElectricalSeries` types and add to `NWBFile`
-  - [ ] Verify that downsampled raw data matches given processed LFP and filtered and thresholded raw data matches processed given spike-thresholded data
-- [ ] Modify/write script to perform downsampling and spike thresholding on raw data in NWB file
+  - [x] Create `ElectricalSeries` types and add to `NWBFile`
+  - [ ] ~~Verify that downsampled raw data matches given processed LFP and filtered and thresholded raw data matches processed given spike-thresholded data~~
+- [x] ~~Modify/write script to perform downsampling and spike thresholding on raw data in NWB file~~
 
 ### Generalize:
 - [ ] Acquire Neuralynx data from other labs
