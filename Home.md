@@ -51,8 +51,8 @@
   - [ ] Verify that timing of sorted spikes matches spike-threshold events
 - [ ] Make spike-thresholded data in NWB work with Plexon Offline Sorter
   - [ ] Write converter for NWB to binary or .mat for input into Plexon Offline Sorter OR 
-  - [ ] Write ephys-only C++ API for reading and writing NWB files and ask Plexon to use it to implement an NWB importer/exporter
-- [ ] Make presentation on phase 2
+  - [ ] ~~Write ephys-only C++ API for reading and writing NWB files and ask Plexon to use it to implement an NWB importer/exporter~~
+- [ ] Make presentation on phase 2 (meeting late October)
   - [ ] Demonstrate usage of NWB community analysis and visualization tools on this data
 
 ### Extra:
