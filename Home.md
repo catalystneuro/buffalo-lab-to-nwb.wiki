@@ -19,7 +19,7 @@
 - [ ] Process Neuralynx events
   - [x] Parse Events.nev data file -- Yoni has already processed this
   - [ ] ~~Encode events in NWBFile~~ **Confirm that events match events from other data sources**
-- [ ] Process behavioral and eye data
+- [x] Process behavioral and eye data
   - Yoni wrote scripts to process behavioral and eye data
   - [x] Parse Eye*.ncs data files
   - [x] Parse .mat data file
@@ -32,10 +32,10 @@
   - [x] Parse SP_Calibration_CalibrationLog_*.txt files
   - [ ] Why do some files have a "replay" suffix? **Emailed Yoni 2019-08-27 about**
   - [x] Create `TimeSeries` and other data types and add to `NWBFile`
-- [x] Address remaining files:
+- [ ] Address remaining files:
   - [x] What does DataProcessingErrors.nde contain?
     - Ignore because it should be empty (16 kb header only)
-  - [] What do GR001.ncs to GR004.ncs represent? Ground recordings? That would make sense given the 124 data channels and the likeliness that they have a 128 channel system. 
+  - [ ] What do GR001.ncs to GR004.ncs represent? Ground recordings? That would make sense given the 124 data channels and the likeliness that they have a 128 channel system. 
     - These are ground recordings and the four should be the same. We should store one just in case.
     - [ ] Store a ground recording. Verify that the four are the same. 
   - [x] How do the SE*.nse (single electrode spike record) and SEGR*.nse files relate to the other files?
@@ -71,5 +71,6 @@
 - [x] ~~Modify/write script to perform downsampling and spike thresholding on raw data in NWB file~~
 
 ### Generalize:
+- [ ] Acquire other Neuralynx data from this lab and make sure conversion works
 - [ ] Acquire Neuralynx data from other labs
 - [ ] Generalize Neuralynx conversion scripts
